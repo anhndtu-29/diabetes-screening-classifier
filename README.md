@@ -1,4 +1,3 @@
-# diabetes-screening-classifier
 # Diabetes Screening Classifier
 
 **Question:** Can self-reported health and lifestyle factors predict diabetes risk among BRFSS 2015 respondents for early preventive screening?
