@@ -9,7 +9,7 @@ License: CC0: Public Domain.
 5-fold CV to tune and compare logistic regression, KNN, random forest, gradient boosting, MLP →
 threshold chosen on out-of-fold predictions for 80% recall → one evaluation on the test set.
 
-**Results:** [Boosted tree], recall [0.81], precision [0.31], ROC-AUC [0.82] on the held-out test set
+**Results:** Boosted tree, recall 0.81, precision 0.31, ROC-AUC 0.82 on the held-out test set
 (base rate ≈ 15%).
 
 **Limitations:** self-reported labels, cross-sectional survey, some features may be consequences
